@@ -1,0 +1,7 @@
+{
+  "name": "@jinpyo-jeon/omp-config",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal OMP skills and agents for evidence-driven swarm work.",
+  "omp": {}
+}
